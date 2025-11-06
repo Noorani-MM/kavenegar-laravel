@@ -147,7 +147,7 @@ catch(\Kavenegar\Exceptions\HttpException $e){
     echo $e->errorMessage();
 }catch(\Exceptions $ex){
    // در صورت بروز خطایی دیگر
-    echo $ex->getMessage()
+    echo $ex->getMessage();
 }
 ```
 
